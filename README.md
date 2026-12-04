@@ -49,30 +49,23 @@
 **Key Learnings and Takeaways:**
 * HR is the start. HR has the true list of people. If HR says someone joined, moved, or left, everything else should follow that. If HR data is wrong, AD and Entra ID will be wrong too.
 * AD is the middle. We used PowerShell to make all 5 users in AD in one go. No clicking one by one, no typing mistakes. AD holds the users, groups, and passwords for the office network.
-* Entra Connect is the bridge. Entra Connect copied the AD users to Entra ID automatically. We did not copy them by hand. So now one change in AD can show up in the cloud too.  
+* Entra Connect is the bridge. Entra Connect copied the AD users to Entra ID automatically. We did not copy them by hand. So now one change in AD can show up in the cloud too.
+  <br><br>
+<small>📌 ***NOTE:*** [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) goes into detail about AD-Entra ID Integration.</small>
 <details>
 <summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
 <br>
  
  #### Architecture Diagram
 ![Architecture_Diagram](Lab01-HR-AD-Entra%20ID-Foundation/Screenshots/Architecture-Diagram.png)
-#### Identity Foundation
-* **HR-Source-Config:**  
-  ![HR-Source-Config](Lab01-Identity-Foundation/Screenshots/HR-Source-Config.png)
-* **Aggregation-Success:**  
-  ![Aggregation-Success](Lab01-Identity-Foundation/Screenshots/Aggregation-Success.png)
-* **Identity-Cubes-List:**  
-  ![Identity-Cubes-List](Lab01-Identity-Foundation/Screenshots/Identity-Cubes-List.png)
-* **Asha-Cube-Detail:**  
-  ![Asha-Cube-Detail](Lab01-Identity-Foundation/Screenshots/Asha-Cube-Detail.png)
-* **Mover-Test-Ravi-Before (Department: Finance):**  
-  ![Mover-Test-Ravi-Before](Lab01-Identity-Foundation/Screenshots/Mover-Test-Ravi-Before.png)
-* **Mover-Test-Ravi-After (Department: IT):**  
-  ![Mover-Test-Ravi-After](Lab01-Identity-Foundation/Screenshots/Mover-Test-Ravi-After.png)
-* **Leaver-Test-Contractor-Before (Status: Active):**  
-  ![Leaver-Test-Contractor-Before](Lab01-Identity-Foundation/Screenshots/Leaver-Test-Contractor-Before.png)
-* **Leaver-Test-Contractor-After (Status: Terminated):**  
-  ![Leaver-Test-Contractor-After](Lab01-Identity-Foundation/Screenshots/Leaver-Test-Contractor-After.png)
+* **HR-Sql:**  
+  ![HR-Sql](Lab01-HR-AD-Entra%20ID-Foundation/Screenshots/HR-Sql.png)
+* **AD-Users:**  
+  ![AD-Users](Lab01-HR-AD-Entra%20ID-Foundation/Screenshots/AD-Users.png)
+* **Entra Connect Sync – Synchronization Service Manager:**  
+  ![Entra-Connect-Sync](Lab01-HR-AD-Entra%20ID-Foundation/Screenshots/Entra-Connect-Sync.png)
+* **Entra-Asha-Detail:**  
+  ![Entra-Asha-Detail](Lab01-HR-AD-Entra%20ID-Foundation/Screenshots/Entra-Asha-Detail.png)
   
 </details>
 
