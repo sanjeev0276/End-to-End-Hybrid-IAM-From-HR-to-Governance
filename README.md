@@ -59,12 +59,11 @@ HR is the authoritative source. HR data is stored in SQL Server 2022, then Power
 
 ### 🔍 Detailed Lab Implementations and Visual Proof
 <a id="lab-1-RBAC-Model"></a>
-#### Lab 1: Identity Foundation
+#### Lab 1: HR-AD-EntraID Foundation
 **Key Learnings and Takeaways:**
-* HR Is the Authoritative Source: IIQ does not invent identity data — it reflects HR truth. Every test in this lab started with a change in `HR_Feed.csv`, not a manual edit in IIQ. If HR is wrong, IIQ is wrong.
-* Correlation with EmployeeID prevents duplicates: Using `EmployeeID` as the Identity + Correlation key ensures one person = one Identity Cube, even when department, title, or email changes. Without it, a Mover becomes two people in IIQ.
-* Mover/Leaver start in HR: Ravi moved Finance → IT in HR, IIQ showed IT. Contractor left, HR said Terminated, IIQ showed Terminated.
-   But IIQ still said Account = Active. Why? HR Status and Account Status are 2 different things. Turning off the account happens in Lab 04.   
+* HR is the start. HR has the true list of people. If HR says someone joined, moved, or left, everything else should follow that. If HR data is wrong, AD and Entra ID will be wrong too.
+* AD is the middle. We used PowerShell to make all 5 users in AD in one go. No clicking one by one, no typing mistakes. AD holds the users, groups, and passwords for the office network.
+* Entra Connect is the bridge. Entra Connect copied the AD users to Entra ID automatically. We did not copy them by hand. So now one change in AD can show up in the cloud too.  
 <details>
 <summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
 <br>
