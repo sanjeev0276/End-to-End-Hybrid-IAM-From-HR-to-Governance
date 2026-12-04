@@ -19,12 +19,12 @@ HR is the authoritative source. HR data is stored in SQL Server 2022, then Power
 [![Okta](https://img.shields.io/badge/Okta-SSO_MFA-00297A?style=flat-square)](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance)
 [![SailPoint](https://img.shields.io/badge/SailPoint-Governance-800000?style=flat-square)](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance)
 
-**Author:** Sanjeev Shrestha| U.S. Citizen | Dallas–Fort Worth Area, TX (Shrestha Technologies)  
-**Target Roles:** IAM/IGA Engineer | Identity Engineer | SailPoint Engineer (2027)  
-**Certification Focus:** Preparing for SailPoint Identity Security Engineer  
-**Environment:** SailPoint IIQ, GitHub, CSV File, Excel | <small><i>Original project. Fictional data. No affiliation.</i></small>
+**Author:** Sanjeev Shrestha | U.S. Citizen | Dallas–Fort Worth Area, TX (Shrestha Technologies)  
+**Target Roles:** IAM/IGA Engineer | Identity Engineer | Entra ID • Okta • SailPoint Engineer (2027)  
+**Certification Focus:** Preparing for SC 300 | SailPoint Identity Security Engineer  
+**Environment:** Microsoft Entra ID, AD, Okta, SailPoint IIQ, VMware, Azure, SQL Server | <small><i>Original project. Fictional data. No affiliation.</i></small>
 ### 🗺️ Overall Architecture Overview 
- ![Architecture_Overview](Overall-Architecture-Diagram-V4.png)
+ ![Architecture_Overview](Overall-Architecture-Diagram.png)
  
 ### 🧭 Quick Navigation and Lab Execution Status
 <a id="lab-execution-status"></a>
