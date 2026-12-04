@@ -8,7 +8,7 @@
 **Author:** Sanjeev Shrestha | U.S. Citizen | Dallas–Fort Worth Area, TX (Shrestha Technologies)  
 **Target Roles:** IAM/IGA Engineer | Identity Engineer | Entra ID • Okta • SailPoint Engineer (2027)  
 **Certification Focus:** Preparing for SC 300 | SailPoint Identity Security Engineer  
-**Environment:** Microsoft Entra ID, AD, Okta, SailPoint IIQ, VMware, Azure, SQL Server | <small><i>Original project. Fictional data. No affiliation.</i></small>
+**Environment:** Entra ID, AD, Okta, SailPoint IIQ, VMware, Azure, SQL Server | <small><i>Original project. Fictional data. No affiliation.</i></small>
 ### 🗺️ Overall Architecture Overview 
  ![Architecture_Overview](Overall-Architecture-Diagram.png)
  
