@@ -1,0 +1,6 @@
+EmployeeID,FirstName,LastName,Email,Department,JobTitle,ManagerEmail,StartDate,Status
+E101,Asha,Joiner,sanjeev0276+asha.joiner@gmail.com,IT,IAM Analyst,sanjeev0276+sarah.manager@gmail.com,1/5/2026,Active
+E102,Ravi,Mover,sanjeev0276+ravi.mover@gmail.com,Finance,Finance Analyst,sanjeev0276+sarah.manager@gmail.com,6/2/2025,Active
+E103,Maya,Leaver,sanjeev0276+maya.leaver@gmail.com,HR,HR Specialist,sanjeev0276+sarah.manager@gmail.com,3/11/2024,Active
+E104,Temp,Contractor,sanjeev0276+temp.contractor@gmail.com,HR,HR Specialist,sanjeev0276+sarah.manager@gmail.com,3/11/2024,Active
+E105,Sarah,Manager,sanjeev0276+sarah.manager@gmail.com,HR,Manager,,3/11/2024,Active
