@@ -51,7 +51,7 @@
 * AD is the middle. We used PowerShell to make all 5 users in AD in one go. No clicking one by one, no typing mistakes. AD holds the users, groups, and passwords for the office network.
 * Entra Connect is the bridge. Entra Connect copied the AD users to Entra ID automatically. We did not copy them by hand. So now one change in AD can show up in the cloud too.
   <br><br>
-<small>📌 ***NOTE:*** [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) goes into detail about AD-Entra ID Integration.</small>
+<small>📌 ***NOTE:*** My [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) goes into detail about AD-Entra ID Integration.</small>
 <details>
 <summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
 <br>
