@@ -55,7 +55,7 @@
 <br>
  
  #### Architecture Diagram
-![Architecture_Diagram](Lab01-HR-AD-Entra ID-Foundation/Screenshots/Architecture-Diagram.png)
+![Architecture_Diagram](Lab01-HR-AD-EntraID-Foundation/Screenshots/Architecture-Diagram.png)
 #### Identity Foundation
 * **HR-Source-Config:**  
   ![HR-Source-Config](Lab01-Identity-Foundation/Screenshots/HR-Source-Config.png)
