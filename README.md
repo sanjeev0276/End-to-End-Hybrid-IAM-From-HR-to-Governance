@@ -16,7 +16,7 @@
 <a id="lab-execution-status"></a>
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
 |-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
-| **Lab 1** | 👥 Identity Foundation | Completed | [Go to Lab 1 >>](#lab-1-RBAC-Model)  |
+| **Lab 1** | 👥 HR-AD-EntraID Foundation | Completed | [Go to Lab 1 >>](#lab-1-RBAC-Model)  |
 | **Lab 2** | 🔑 RBAC and Entitlements | Completed | [Go to Lab 2 >>](#lab-2-SAML-SSO-Integration) |
 | **Lab 3** | ⚖️ SoD and Policy Violations | Completed | [Go to Lab 3 >>](#lab-3-MFA-Policy)  |
 | **Lab 4** | ✍️ Access Certification and Requests | Completed | [Go to Lab 4 >>](#lab-4-JML-Lifecycle) |
@@ -55,7 +55,7 @@
 <br>
  
  #### Architecture Diagram
-![Architecture_Diagram](Lab01-Identity-Foundation/Screenshots/Architecture_Diagram.png)
+![Architecture_Diagram](Lab01-HR-AD-Entra ID-Foundation/Screenshots/Architecture-Diagram.png)
 #### Identity Foundation
 * **HR-Source-Config:**  
   ![HR-Source-Config](Lab01-Identity-Foundation/Screenshots/HR-Source-Config.png)
