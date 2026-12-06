@@ -60,7 +60,7 @@
 ![Architecture_Diagram](Lab01-HR-AD-Entra%20ID-Foundation/Screenshots/Architecture-Diagram.png)
 * **HR-Sql:**  
   ![HR-Sql](Lab01-HR-AD-Entra%20ID-Foundation/Screenshots/HR-Sql.png)
-* **AD-Users:**  
+* **AD-Users-Asha:**  
   ![AD-Users](Lab01-HR-AD-Entra%20ID-Foundation/Screenshots/AD-Users.png)
 * **Entra Connect Sync – Synchronization Service Manager:**  
   ![Entra-Connect-Sync](Lab01-HR-AD-Entra%20ID-Foundation/Screenshots/Entra-Connect-Sync.png)
