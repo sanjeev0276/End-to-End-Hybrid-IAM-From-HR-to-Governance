@@ -51,7 +51,7 @@
 * AD is the middle. PowerShell made users in one go. No clicking one by one. AD holds users, groups, and passwords.
 * Entra Connect is the bridge. It copied AD users to Entra ID automatically.Changes in AD show up in Entra ID.
   <br><br>
-<small>📌 ***NOTE:*** My [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) goes into detail about AD-Entra ID Integration.</small>
+<small>📌 ***NOTE:*** My [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) (Lab 5) goes into detail on AD-Entra ID Integration.</small>
 <details>
 <summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots ➡️</b></summary>
 <br>
