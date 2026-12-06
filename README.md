@@ -53,7 +53,7 @@
   <br><br>
 <small>📌 ***NOTE:*** My [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) goes into detail about AD-Entra ID Integration.</small>
 <details>
-<summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots ➡️</b></summary>
 <br>
  
  #### Architecture Diagram
