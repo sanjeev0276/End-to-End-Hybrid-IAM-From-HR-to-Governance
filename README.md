@@ -47,9 +47,9 @@
 <a id="lab-1-RBAC-Model"></a>
 #### Lab 1: HR-AD-EntraID Foundation
 **Key Learnings and Takeaways:**
-* HR is the start. HR has the true list of people. If HR says someone joined, moved, or left, everything else should follow that. If HR data is wrong, AD and Entra ID will be wrong too.
-* AD is the middle. We used PowerShell to make all 5 users in AD in one go. No clicking one by one, no typing mistakes. AD holds the users, groups, and passwords for the office network.
-* Entra Connect is the bridge. Entra Connect copied the AD users to Entra ID automatically. We did not copy them by hand. So now one change in AD can show up in the cloud too.
+* HR is the start. HR has the true list. HR says joined, moved, or left. Everyone follows HR.
+* AD is the middle. PowerShell made users in one go. No clicking one by one. AD holds users, groups, and passwords.
+* Entra Connect is the bridge. It copied AD users to Entra ID automatically.Changes in AD show up in Entra ID.
   <br><br>
 <small>📌 ***NOTE:*** My [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) goes into detail about AD-Entra ID Integration.</small>
 <details>
