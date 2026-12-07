@@ -90,14 +90,16 @@
   ![Asha-Joiners-Group-In-AD](Lab02-Okta-SSO-MFA/Screenshots/Asha-Joiners-Group-In-AD.png)
 * **Okta-AD-Connection-Successful:**  
   ![Okta-AD-Connection-Successful](Lab02-Okta-SSO-MFA/Screenshots/Okta-AD-Connection-Successful.png)
-* **Ravi-Roles:**  
-  ![Ravi-Roles](Lab02-RBAC-Entitlements/Screenshots/Ravi-Roles.png)
-* **Asha-Roles:**  
-  ![Asha-Roles](Lab02-RBAC-Entitlements/Screenshots/Asha-Roles.png)
-* **Maya-Roles:**  
-  ![Maya-Roles](Lab02-RBAC-Entitlements/Screenshots/Maya-Roles.png)
-* **Temp-Roles:**  
-  ![Temp-Roles](Lab02-RBAC-Entitlements/Screenshots/Temp-Roles.png)
+* **Users-In-Okta-From-AD:**  
+  ![Users-In-Okta-From-AD](Lab02-Okta-SSO-MFA/Screenshots/Users-In-Okta-From-AD.png)
+* **Groups-In-Okta-From-AD:**  
+  ![Groups-In-Okta-From-AD](Lab02-Okta-SSO-MFA/Screenshots/Groups-In-Okta-From-AD.png)
+* **MFA-Enrollement-Policy:**  
+  ![MFA-Enrollement-Policy](Lab02-Okta-SSO-MFA/Screenshots/MFA-Enrollement-Policy.png)
+* **Asha-MFA-Login:**  
+  ![Asha-MFA-Login](Lab02-Okta-SSO-MFA/Screenshots/Asha-MFA-Login.png)
+* **Asha-MFA-Success-SSO-Assigned:**  
+  ![Asha-MFA-Success-SSO-Assigned](Lab02-Okta-SSO-MFA/Screenshots/Asha-MFA-Success-SSO-Assigned.png)
 </details>
 
 ---
