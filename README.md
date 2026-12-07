@@ -17,7 +17,7 @@
 | Lab       | Focus Area                 | Status | Jump to Lab  |
 |-----------|-------------------------------------------|-----------|---------------------------------------------------------------------------|
 | **Lab 1** | 👥 HR-AD-EntraID Foundation |✅ |[**Go to Lab 1 >>**](#lab-1-RBAC-Model)  |
-| **Lab 2** | 🔑 RBAC and Entitlements | ✅ |[**Go to Lab 2 >>**](#lab-2-SAML-SSO-Integration) |
+| **Lab 2** | 🔑 Okta-SSO-MFA | ✅ |[**Go to Lab 2 >>**](#lab-2-SAML-SSO-Integration) |
 | **Lab 3** | ⚖️ SoD and Policy Violations | ✅ |[**Go to Lab 3 >>**](#lab-3-MFA-Policy)  |
 | **Lab 4** | ✍️ Access Certification and Requests | ✅ |[**Go to Lab 4 >>**](#lab-4-JML-Lifecycle) |
 ---
@@ -69,19 +69,17 @@
   
 </details>
 
----
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-2-SAML-SSO-Integration"></a>
-### Lab 2: RBAC and Entitlements
+### Lab 2: Okta-SSO-MFA
 **Key Learnings and Takeaways:**
-* A Role is a bundle, not a single permission: An entitlement is one access — like one group or one app. A Role groups those entitlements together. Instead of granting 3 separate items, you grant 1 Role and the user gets all 3.
-* Assign access by Department, not by individual: In a real company you can't manage people one by one. So you make a rule: Finance gets Finance-Base, IT gets IT-Base. When a new person joins, their department decides their access for them. It scales.
-* A move is two actions, not one: When Ravi moved from Finance to IT, giving him IT-Base was only half the job.
-You also have to remove Finance-Base. If you skip the removal, he keeps old access he no longer needs — and that's exactly how SoD violations and audit findings happen.
-
+* AD is source. Okta is login. AD holds users. Okta checks login.
+* MFA stops password theft. Password alone is not enough. Need phone code too.
+* SSO is 1 login. many apps Login once in Okta. Open apps without new password.
+  
 <details>
-<summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots ➡️</b></summary>
 
 <br>
 
@@ -103,7 +101,7 @@ You also have to remove Finance-Base. If you skip the removal, he keeps old acce
 </details>
 
 ---
-**[↑ Back to Lab Execution Status](#lab-execution-status)**
+### [↑ Back to Lab Execution Status](#lab-execution-status)
 <a id="lab-3-MFA-Policy"></a>
 ### Lab 3: SoD and Policy Violations
 
