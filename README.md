@@ -84,7 +84,7 @@
 <br>
 
 #### Architecture Diagram
-![Architecture Diagram](Lab02-RBAC-Entitlements/Screenshots/Architecture_Diagram.png)
+![Architecture Diagram](Lab02-Okta-SSO-MFA/Screenshots/Architecture-Diagram.png)
 
 * **Finance-Role:**  
   ![Finance-Role](Lab02-RBAC-Entitlements/Screenshots/Finance-Role.png)
