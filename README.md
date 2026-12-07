@@ -86,10 +86,10 @@
 #### Architecture Diagram
 ![Architecture Diagram](Lab02-Okta-SSO-MFA/Screenshots/Architecture-Diagram.png)
 
-* **Finance-Role:**  
-  ![Finance-Role](Lab02-RBAC-Entitlements/Screenshots/Finance-Role.png)
-* **IT-Role:**  
-  ![IT-Role](Lab02-RBAC-Entitlements/Screenshots/IT-Role.png)
+* **Asha-In-Joiners-Group-In-AD:**  
+  ![Asha-Joiners-Group-In-AD](Lab02-Okta-SSO-MFA/Screenshots/Asha-Joiners-Group-In-AD.png)
+* **Okta-AD-Connection-Successful:**  
+  ![Okta-AD-Connection-Successful](Lab02-Okta-SSO-MFA/Screenshots/Okta-AD-Connection-Successful.png)
 * **Ravi-Roles:**  
   ![Ravi-Roles](Lab02-RBAC-Entitlements/Screenshots/Ravi-Roles.png)
 * **Asha-Roles:**  
