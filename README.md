@@ -18,7 +18,7 @@
 |-----------|-------------------------------------------|-----------|---------------------------------------------------------------------------|
 | **Lab 1** | 👥 HR-AD-EntraID Foundation |✅ |[**Go to Lab 1 >>**](#lab-1-RBAC-Model)  |
 | **Lab 2** | 🔑 Okta-SSO-MFA | ✅ |[**Go to Lab 2 >>**](#lab-2-SAML-SSO-Integration) |
-| **Lab 3** | ⚖️ SoD and Policy Violations | ✅ |[**Go to Lab 3 >>**](#lab-3-MFA-Policy)  |
+| **Lab 3** | ⚖️ SailPoint-IIQ-IGA-Fundamentals | ✅ |[**Go to Lab 3 >>**](#lab-3-MFA-Policy)  |
 | **Lab 4** | ✍️ Access Certification and Requests | ✅ |[**Go to Lab 4 >>**](#lab-4-JML-Lifecycle) |
 ---
 ### 📈 Summary and Business Impact
@@ -105,12 +105,12 @@
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 <a id="lab-3-MFA-Policy"></a>
-### Lab 3: SoD and Policy Violations
+### Lab 3: SailPoint-IIQ-IGA-Fundamentals
 
 **Key Learnings and Takeaways:**
-* Don't let one person do both jobs: Asha could make a payment and approve it herself. That's how fraud happens. SoD says no.
-* A violation is a warning, not just an error: When the policy check found Asha, it was not punishing her. It was flagging a risky setup before it turned into real fraud. Violations show where to look.
-* Find it, fix it, prove it: SoD sets the rule. The violation proves the rule works. Removing the extra access and getting a clean re-check closes the loop.
+* HR is source. AD is hub.HR → AD → everything else pulls from AD
+* SailPoint doesn't create users. It pulls from AD and governs
+* Certification, SoD, audit logs, revoke — prove who should still have access
 
 <details>
 <summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots >></b></summary>
@@ -118,18 +118,18 @@
 <br>
 
 #### Architecture Diagram
-![Architecture Diagram](Lab03-SoD-Policy-Violations/Screenshots/Architecture-Diagram.png)
+![Architecture Diagram](Lab03-SailPoint-IIQ-IGA-Fundamentals/Screenshots/Architecture-Diagram.png)
 
 * **Entitlements-Created:**  
-  ![Entitlements-Created](Lab03-SoD-Policy-Violations/Screenshots/Entitlements-Created.png)
-* **SoD-Policy-List:**  
-  ![SoD-Policy-List](Lab03-SoD-Policy-Violations/Screenshots/SoD-Policy-List.png)
+  ![Aggregation-HR-Source](Lab03-SailPoint-IIQ-IGA-Fundamentals/Screenshots/Aggregation-HR-Source.png)
+* **Identity-Cubes:**  
+  ![Identity-Cubes](Lab03-SailPoint-IIQ-IGA-Fundamentals/Screenshots/Identity-Cubes.png)
+* **Roles:**  
+  ![Roles](Lab03-SailPoint-IIQ-IGA-Fundamentals/Screenshots/Roles.png)
 * **SoD-Policy:**  
-  ![SoD-Policy](Lab03-SoD-Policy-Violations/Screenshots/SoD-Policy.png)
-* **Asha-Violation-Found:**  
-  ![Asha-Violation-Found](Lab03-SoD-Policy-Violations/Screenshots/Asha-Violation-Found.png)
-* **Asha-Violation-Fixed:**  
-  ![Asha-Violation-Fixed](Lab03-SoD-Policy-Violations/Screenshots/Asha-Violation-Fixed.png)
+  ![SoD-Policy](Lab03-SailPoint-IIQ-IGA-Fundamentals/Screenshots/SoD-Policy.png)
+* **Certification-Campaign:**  
+  ![Certification-Campaign](Lab03-SailPoint-IIQ-IGA-Fundamentals/Screenshots/Certification-Campaign.png)
 
 </details>
 
