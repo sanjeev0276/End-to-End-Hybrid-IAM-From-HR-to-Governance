@@ -120,7 +120,7 @@
 #### Architecture Diagram
 ![Architecture Diagram](Lab03-SailPoint-IIQ-IGA-Fundamentals/Screenshots/Architecture-Diagram.png)
 
-* **Entitlements-Created:**  
+* **Aggregation-HR-Source:**  
   ![Aggregation-HR-Source](Lab03-SailPoint-IIQ-IGA-Fundamentals/Screenshots/Aggregation-HR-Source.png)
 * **Identity-Cubes:**  
   ![Identity-Cubes](Lab03-SailPoint-IIQ-IGA-Fundamentals/Screenshots/Identity-Cubes.png)
