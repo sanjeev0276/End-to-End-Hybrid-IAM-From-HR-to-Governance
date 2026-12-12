@@ -163,14 +163,14 @@
 * **AD-After-Details:**  
  ![AD-After-Details](Lab04-JML-PowerShell/Screenshots/AD-After-Details.png) 
 
-* **Manager-Decision:**  
-  ![Manager-Decision](Lab04-Access-Certification-And-Requests/Screenshots/Manager-Decision.png)
+* **EntraID-Maya-Disabled-Profile:**  
+  ![EntraID-Maya-Disabled-Profile](Lab04-JML-PowerShell/Screenshots/EntraID-Maya-Disabled-Profile.png)
   
-* **Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements:**  
-  ![Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements](Lab04-Access-Certification-And-Requests/Screenshots/Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements.png)
+* **EntraID-Ravi-Finance-Profile:**  
+  ![EntraID-Ravi-Finance-Profile](Lab04-JML-PowerShell/Screenshots/EntraID-Ravi-Finance-Profile.png)
 
-* **Access-Request-Approved:**  
-  ![Access-Request-Approved](Lab04-Access-Certification-And-Requests/Screenshots/Access-Request-Approved.png)
+* **EntraID-Users-After:**  
+  ![EntraID-Users-After](Lab04-JML-PowerShell/Screenshots/EntraID-Users-After.png)
 
 </details>
 
