@@ -19,7 +19,7 @@
 | **Lab 1** | 👥 HR-AD-EntraID Foundation |✅ |[**Go to Lab 1 >>**](#lab-1-RBAC-Model)  |
 | **Lab 2** | 🔑 Okta-SSO-MFA | ✅ |[**Go to Lab 2 >>**](#lab-2-SAML-SSO-Integration) |
 | **Lab 3** | ⚖️ SailPoint-IIQ-IGA-Fundamentals | ✅ |[**Go to Lab 3 >>**](#lab-3-MFA-Policy)  |
-| **Lab 4** | ✍️ Access Certification and Requests | ✅ |[**Go to Lab 4 >>**](#lab-4-JML-Lifecycle) |
+| **Lab 4** | ✍️ JML-PowerShell | ✅ |[**Go to Lab 4 >>**](#lab-4-JML-Lifecycle) |
 ---
 ### 📈 Summary and Business Impact
 * **One trusted source for every identity (Lab 1):** HR feed becomes the single truth. No manual accounts, no duplicate identities.
@@ -113,7 +113,7 @@
 * Certification, SoD, audit logs, revoke — prove who should still have access
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots ➡️</b></summary>
 
 <br>
 
@@ -137,21 +137,19 @@
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
 <a id="lab-4-JML-Lifecycle"></a>
-### Lab 4: Access Certification and Requests
+### Lab 4: JML-PowerShell
 **Key Learnings and Takeaways:**
-* A review is just a check-up: Every few months, a manager looks at who has what access and asks: “Do they still need this?”
-If yes — approve. If no — revoke. Simple as that.
-* Leavers must lose access fast: The Contractor was already terminated in Lab 1, but still had IT access left.
-The review caught it, and we revoked it. If no one checks, old access just sits there — and that’s how breaches happen.
-* Access should be asked for, not assumed: Asha didn’t just get Finance-Reports-Read. She asked for it, her manager approved it, then it was granted. That one paper trail — who asked, who approved, when — is what auditors love.
+* HR drives everything. One HR change starts the whole flow.
+* JML = 3 moves. Joiner creates, Mover updates, Leaver disables.
+* AD change syncs forward. Entra ID updates, SailPoint picks it up on next pull.
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots ➡️</b></summary>
 
 <br>
 
 #### Architecture Diagram
-![Architecture Diagram](Lab04-Access-Certification-And-Requests/Screenshots/Architecture-Diagram.png)
+![Architecture Diagram](Lab04-JML-PowerShell/Screenshots/Architecture-Diagram.png)
 
 * **Identity-Warehouse-Managers:**  
   ![Identity-Warehouse-Managers](Lab04-Access-Certification-And-Requests/Screenshots/Identity-Warehouse-Managers.png)  
