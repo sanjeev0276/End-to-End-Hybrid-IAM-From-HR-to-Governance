@@ -151,11 +151,17 @@
 #### Architecture Diagram
 ![Architecture Diagram](Lab04-JML-PowerShell/Screenshots/Architecture-Diagram.png)
 
-* **Identity-Warehouse-Managers:**  
-  ![Identity-Warehouse-Managers](Lab04-Access-Certification-And-Requests/Screenshots/Identity-Warehouse-Managers.png)  
+* **HR-Employees-Before-Details:**  
+  ![HR-Employees-Before-Details](Lab04-JML-PowerShell/Screenshots/HR-Employees-Before-Details.png)  
 
-* **Certification-Campaign:**  
- ![Certification-Campaign](Lab04-Access-Certification-And-Requests/Screenshots/Certification-Campaign.png)  
+* **HR-Employees-After-Details:**  
+ ![HR-Employees-After-Details](Lab04-JML-PowerShell/Screenshots/HR-Employees-After-Details.png)
+
+* **AD-Before-Details:**  
+  ![AD-Before-Details](Lab04-JML-PowerShell/Screenshots/AD-Before-Details.png)  
+
+* **AD-After-Details:**  
+ ![AD-After-Details](Lab04-JML-PowerShell/Screenshots/AD-After-Details.png) 
 
 * **Manager-Decision:**  
   ![Manager-Decision](Lab04-Access-Certification-And-Requests/Screenshots/Manager-Decision.png)
