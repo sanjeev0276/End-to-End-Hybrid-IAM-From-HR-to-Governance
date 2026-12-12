@@ -157,10 +157,10 @@
 * **HR-Employees-After-Details:**  
  ![HR-Employees-After-Details](Lab04-JML-PowerShell/Screenshots/HR-Employees-After-Details.png)
 
-* **AD-Before-Details:**  
+* **Active-Directory-Before-Details:**  
   ![AD-Before-Details](Lab04-JML-PowerShell/Screenshots/AD-Before-Details.png)  
 
-* **AD-After-Details:**  
+* **Active-Directory-After-Details:**  
  ![AD-After-Details](Lab04-JML-PowerShell/Screenshots/AD-After-Details.png) 
 
 * **EntraID-Maya-Disabled-Profile:**  
