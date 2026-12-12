@@ -10,7 +10,7 @@
 **Certification:** Preparing for SC 300 | SailPoint Identity Security Engineer  
 **Environment:** Entra ID, AD, Okta, SailPoint IIQ, VMware, Azure, SQL Server | <small><i>Original project. Fictional data. No affiliation.</i></small>
 ### 🗺️ Overall Architecture Overview 
- ![Architecture_Overview](Overall-Architecture-Diagram.png)
+ ![Architecture_Overview](Overall-Architecture-Diagram-V2.png)
  
 ### 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
