@@ -192,7 +192,7 @@
 <br>
 
 #### Architecture Diagram
-![Architecture Diagram](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Architecture_Diagram.png)
+![Architecture Diagram](Lab05-Governance-RBAC/Screenshots/Architecture-Diagram.png)
 
 #### MFA & Policy Verification
 * **Authenticator Enrollment & Passwordless Setup:**  
