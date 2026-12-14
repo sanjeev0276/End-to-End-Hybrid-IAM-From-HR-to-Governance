@@ -194,26 +194,33 @@
 #### Architecture Diagram
 ![Architecture Diagram](Lab05-Governance-RBAC/Screenshots/Architecture-Diagram.png)
 
-#### MFA & Policy Verification
-* **Authenticator Enrollment & Passwordless Setup:**  
-  ![Enroll Okta Verify](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Enroll_Okta_Verify.png)  
-  ![Passwordless Enrollment](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Passwordless_Enrollment_1.png)
-* **Network Zones & Adaptive Rules:**  
-  ![Network Zones](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Network_Zones.png)  
-  ![Adaptive Policy Outside Network](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Risk_Based_Adaptive_MFA_Policy_OutsideNetwork.png)  
-  ![Adaptive Policy Corporate Network](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Risk_Based_Adaptive_MFA_Policy_Corporate.png)
-* **Step-Up Authentication Engine:**  
-  ![Step Up Policy](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Step_Up_Authentication_Policy.png)  
-  ![Step Up Rule](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Step_Up_Authentication_Rule.png)  
-  ![Step Up High Assurance](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Step_Up_Authentication_High_Assurance_Policy.png)
-* **User Authentication Testing:**  
-  ![John Smith Access](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/John_Smith_Access.png)  
-  ![Jane Doe Access](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Jane_Doe_Access.png)
+* **HR-Employees-Before-Details:**  
+  ![HR-Employees-Before-Details](Lab04-JML-PowerShell/Screenshots/HR-Employees-Before-Details.png)  
+
+* **HR-Employees-After-Details:**  
+ ![HR-Employees-After-Details](Lab04-JML-PowerShell/Screenshots/HR-Employees-After-Details.png)
+
+* **Active-Directory-Before-Details:**  
+  ![AD-Before-Details](Lab04-JML-PowerShell/Screenshots/AD-Before-Details.png)  
+
+* **Active-Directory-After-Details:**  
+ ![AD-After-Details](Lab04-JML-PowerShell/Screenshots/AD-After-Details.png) 
+
+* **EntraID-Maya-Disabled-Profile:**  
+  ![EntraID-Maya-Disabled-Profile](Lab04-JML-PowerShell/Screenshots/EntraID-Maya-Disabled-Profile.png)
+  
+* **EntraID-Ravi-Finance-Profile:**  
+  ![EntraID-Ravi-Finance-Profile](Lab04-JML-PowerShell/Screenshots/EntraID-Ravi-Finance-Profile.png)
+
+* **EntraID-Users-After:**  
+  ![EntraID-Users-After](Lab04-JML-PowerShell/Screenshots/EntraID-Users-After.png)
 
 </details>
 
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
+
+
 
 <a id="lab-6-okta-jml-lifecycle-automation"></a>
 ### Lab 6: Okta JML Lifecycle Automation
