@@ -20,6 +20,8 @@
 | **Lab 2** | 🔑 Okta-SSO-MFA | ✅ |[**Go to Lab 2 >>**](#lab-2-SAML-SSO-Integration) |
 | **Lab 3** | ⚖️ SailPoint-IIQ-IGA-Fundamentals | ✅ |[**Go to Lab 3 >>**](#lab-3-MFA-Policy)  |
 | **Lab 4** | ✍️ JML-PowerShell | ✅ |[**Go to Lab 4 >>**](#lab-4-JML-Lifecycle) |
+| **Lab 5** | Adaptive MFA, Step-Up & Zero Trust | ✅ | [**Go to Lab 5 >>**](#lab-5-adaptive-mfa-step-up-authentication--zero-trust) |
+| **Lab 6** | JML Lifecycle Automation | ✅ | [**Go to Lab 6 >>**](#lab-6-okta-jml-lifecycle-automation) 
 ---
 ### 📈 Summary and Business Impact
 * **One trusted source for every identity (Lab 1):** HR feed becomes the single truth. No manual accounts, no duplicate identities.
@@ -172,6 +174,81 @@
 * **EntraID-Users-After:**  
   ![EntraID-Users-After](Lab04-JML-PowerShell/Screenshots/EntraID-Users-After.png)
 
+</details>
+
+---
+### [↑ Back to Lab Execution Status](#lab-execution-status)
+
+<a id="lab-5-adaptive-mfa-step-up-authentication--zero-trust"></a>
+### Lab 5: Adaptive MFA, Step-Up Authentication and Zero Trust
+**🔑 Key Learnings and Takeaways:**
+* Defined trusted vs. untrusted IP Network Zones. Constructed Adaptive Sign-On Rules to require MFA or block access based on client network context.
+* Enforced step-up authentication policies on high-value resources (e.g., SharePoint) to challenge active sessions upon accessing sensitive data.
+
+<details>
+<summary>🖼️ <strong>CLICK HERE To View LAB 5 Diagrams And Screenshots ➡️</strong></summary>
+
+<br>
+
+#### Architecture Diagram
+![Architecture Diagram](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Architecture_Diagram.png)
+
+#### MFA & Policy Verification
+* **Authenticator Enrollment & Passwordless Setup:**  
+  ![Enroll Okta Verify](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Enroll_Okta_Verify.png)  
+  ![Passwordless Enrollment](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Passwordless_Enrollment_1.png)
+* **Network Zones & Adaptive Rules:**  
+  ![Network Zones](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Network_Zones.png)  
+  ![Adaptive Policy Outside Network](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Risk_Based_Adaptive_MFA_Policy_OutsideNetwork.png)  
+  ![Adaptive Policy Corporate Network](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Risk_Based_Adaptive_MFA_Policy_Corporate.png)
+* **Step-Up Authentication Engine:**  
+  ![Step Up Policy](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Step_Up_Authentication_Policy.png)  
+  ![Step Up Rule](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Step_Up_Authentication_Rule.png)  
+  ![Step Up High Assurance](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Step_Up_Authentication_High_Assurance_Policy.png)
+* **User Authentication Testing:**  
+  ![John Smith Access](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/John_Smith_Access.png)  
+  ![Jane Doe Access](Lab%205%20-%20Okta%20MFA%20and%20Adaptive%20Authentication/Screenshots/Jane_Doe_Access.png)
+
+</details>
+
+---
+### [↑ Back to Lab Execution Status](#lab-execution-status)
+
+<a id="lab-6-okta-jml-lifecycle-automation"></a>
+### Lab 6: Okta JML Lifecycle Automation
+**🔑 Key Learnings & Takeaways:**
+- Automates Joiner, Mover, and Leaver lifecycle actions using PowerShell and Active Directory.
+- Uses the Okta AD Agent and Full/Incremental Import to validate applicable AD changes in Okta.
+- Supports CSV-driven batch processing for multiple lifecycle actions.
+<details>
+<summary>🖼️ <strong>CLICK HERE To View LAB 6 Diagrams And Screenshots ➡️</strong></summary>
+
+<br>
+
+#### Architecture Diagram
+![Architecture Diagram](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Architecture_Diagram.png)
+
+#### Joiner Mover Leaver Lifecycle
+* **Joiner Onboarding Script:**  
+  ![Joiner_Onboarding_Script](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Joiner_Onboarding_Script.png)    
+* **IT Confirmation:**  
+  ![IT_Confirmation](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/IT_Confirmation.png)  
+* **Mover Script:**  
+  ![Mover_Script](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Mover_Script.png)    
+* **Finance Confirmation:**  
+  ![Finance_Confirmation](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Finance_Confirmation.png)
+* **Leaver Script:**  
+  ![Leaver_Script](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Leaver_Script.png)
+* **Deactivation Confirmation:**  
+  ![Deactivation_Confirmation](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Deactivation_Confirmation.png)
+* **CSV Driven Batch Processing:**  
+  ![CSV_Driven_Batch_Processing](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/CSV_Driven_Batch_Processing.png)
+* **Activated Deactivated Confirmation:** 
+  ![Activated_Deactivated_Confirmation](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Activated_Deactivated_Confirmation.png)
+* **HR Group Confirmation:** 
+  ![HR_Group_Confirmation](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/HR_Group_Confirmation.png)
+* **Finance Group Confirmation:** 
+  ![Finance_Group_Confirmation](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Finance_Group_Confirmation.png)
 </details>
 
 ---
