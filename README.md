@@ -182,8 +182,9 @@
 <a id="lab-5-adaptive-mfa-step-up-authentication--zero-trust"></a>
 ### Lab 5: Adaptive MFA, Step-Up Authentication and Zero Trust
 **🔑 Key Learnings and Takeaways:**
-* Defined trusted vs. untrusted IP Network Zones. Constructed Adaptive Sign-On Rules to require MFA or block access based on client network context.
-* Enforced step-up authentication policies on high-value resources (e.g., SharePoint) to challenge active sessions upon accessing sensitive data.
+* Access follows role, not person.
+* No access without request and approval.
+* Revoke is part of governance, not cleanup.
 
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 5 Diagrams And Screenshots ➡️</strong></summary>
