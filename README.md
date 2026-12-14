@@ -20,7 +20,7 @@
 | **Lab 2** | 🔑 Okta-SSO-MFA | ✅ |[**Go to Lab 2 >>**](#lab-2-SAML-SSO-Integration) |
 | **Lab 3** | ⚖️ SailPoint-IIQ-IGA-Fundamentals | ✅ |[**Go to Lab 3 >>**](#lab-3-MFA-Policy)  |
 | **Lab 4** | ✍️ JML-PowerShell | ✅ |[**Go to Lab 4 >>**](#lab-4-JML-Lifecycle) |
-| **Lab 5** | Adaptive MFA, Step-Up & Zero Trust | ✅ | [**Go to Lab 5 >>**](#lab-5-adaptive-mfa-step-up-authentication--zero-trust) |
+| **Lab 5** | 🏛️ Governance-RBAC | ✅ | [**Go to Lab 5 >>**](#lab-5-adaptive-mfa-step-up-authentication--zero-trust) |
 | **Lab 6** | JML Lifecycle Automation | ✅ | [**Go to Lab 6 >>**](#lab-6-okta-jml-lifecycle-automation) 
 ---
 ### 📈 Summary and Business Impact
