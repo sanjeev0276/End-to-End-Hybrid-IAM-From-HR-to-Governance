@@ -205,9 +205,6 @@
 
 * **Request-Asha-ITBase-Submitted:**  
  ![Request-Asha-ITBase-Submitted](Lab05-Governance-RBAC/Screenshots/Request-Asha-ITBase-Submitted.png) 
-
-* **EntraID-Maya-Disabled-Profile:**  
-  ![EntraID-Maya-Disabled-Profile](Lab05-Governance-RBAC/Screenshots/EntraID-Maya-Disabled-Profile.png)
   
 * **Role-Entitlements:**  
   ![Role-Entitlements](Lab05-Governance-RBAC/Screenshots/Role-Entitlements.png)
