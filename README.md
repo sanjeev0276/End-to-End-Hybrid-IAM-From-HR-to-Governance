@@ -194,7 +194,7 @@
 #### Architecture Diagram
 ![Architecture Diagram](Lab05-Governance-RBAC/Screenshots/Architecture-Diagram.png)
 
-* **SailPoint-Identities-After:**  
+* **SailPoint-Identities-After-Aggregation:**  
   ![SailPoint-Identities-After](Lab05-Governance-RBAC/Screenshots/SailPoint-Identities-After.png)  
 
 * **Role-List:**  
