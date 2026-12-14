@@ -194,26 +194,33 @@
 #### Architecture Diagram
 ![Architecture Diagram](Lab05-Governance-RBAC/Screenshots/Architecture-Diagram.png)
 
-* **HR-Employees-Before-Details:**  
-  ![HR-Employees-Before-Details](Lab04-JML-PowerShell/Screenshots/HR-Employees-Before-Details.png)  
+* **SailPoint-Identities-After:**  
+  ![SailPoint-Identities-After](Lab05-Governance-RBAC/Screenshots/SailPoint-Identities-After.png)  
 
-* **HR-Employees-After-Details:**  
- ![HR-Employees-After-Details](Lab04-JML-PowerShell/Screenshots/HR-Employees-After-Details.png)
+* **Role-List:**  
+ ![Role-List](Lab05-Governance-RBAC/Screenshots/Role-List.png)
 
-* **Active-Directory-Before-Details:**  
-  ![AD-Before-Details](Lab04-JML-PowerShell/Screenshots/AD-Before-Details.png)  
+* **Request-Temp-Finance-Submitted:**  
+  ![Request-Temp-Finance-Submitted](Lab05-Governance-RBAC/Screenshots/Request-Temp-Finance-Submitted.png)  
 
-* **Active-Directory-After-Details:**  
- ![AD-After-Details](Lab04-JML-PowerShell/Screenshots/AD-After-Details.png) 
+* **Request-Asha-ITBase-Submitted:**  
+ ![Request-Asha-ITBase-Submitted](Lab05-Governance-RBAC/Screenshots/Request-Asha-ITBase-Submitted.png) 
 
 * **EntraID-Maya-Disabled-Profile:**  
-  ![EntraID-Maya-Disabled-Profile](Lab04-JML-PowerShell/Screenshots/EntraID-Maya-Disabled-Profile.png)
+  ![EntraID-Maya-Disabled-Profile](Lab05-Governance-RBAC/Screenshots/EntraID-Maya-Disabled-Profile.png)
   
-* **EntraID-Ravi-Finance-Profile:**  
-  ![EntraID-Ravi-Finance-Profile](Lab04-JML-PowerShell/Screenshots/EntraID-Ravi-Finance-Profile.png)
+* **Role-Entitlements:**  
+  ![Role-Entitlements](Lab05-Governance-RBAC/Screenshots/Role-Entitlements.png)
 
-* **EntraID-Users-After:**  
-  ![EntraID-Users-After](Lab04-JML-PowerShell/Screenshots/EntraID-Users-After.png)
+* **Requests-Approved-Rejected:**  
+  ![Requests-Approved-Rejected](Lab05-Governance-RBAC/Screenshots/Requests-Approved-Rejected.png)
+  
+* **Certification:**  
+  ![Certification](Lab05-Governance-RBAC/Screenshots/Certification.png)
+  
+* **Revoke-AD-After:**  
+  ![Revoke-AD-After](Lab05-Governance-RBAC/Screenshots/Revoke-AD-After.png)
+
 
 </details>
 
