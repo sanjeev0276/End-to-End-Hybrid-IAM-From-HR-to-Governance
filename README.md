@@ -258,6 +258,9 @@ Scope: Lab-scale demo with 6 fictional identities - built to demonstrate the ful
 | 🏛️ Lab 5 | Access by role, reviewed and cleaned up |
 | 🏢 Lab 6 | Prove access with audit + match check |
 
+### 🔜 What's Next
+**SailPoint API-Driven IGA Automation** *Original Coming Soon*<br>
+
 ---
 **🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
 
