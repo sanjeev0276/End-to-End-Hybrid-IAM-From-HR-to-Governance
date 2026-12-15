@@ -228,7 +228,7 @@
 * **Audit-Log:**  
   ![Audit-Log](Lab06-Audit-Enterprise-View/Screenshots/Audit-Log.png)  
 * **Audit-Revoke-Detail:**  
-  ![Audit-Revoke-Detail](Lab06-Audit-Enterprise-View/Audit-Revoke-Detail.png)    
+  ![Audit-Revoke-Detail](Lab06-Audit-Enterprise-View/Screenshots/Audit-Revoke-Detail.png)    
 * **Failure-Test:**  
   ![Failure-Test](Lab06-Audit-Enterprise-View/Screenshots/Failure-Test.png)
 * **Reconciliation:**  
