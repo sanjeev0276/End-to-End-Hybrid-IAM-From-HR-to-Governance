@@ -56,7 +56,7 @@
   <br><br>
 <small>📌 ***NOTE:*** My [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) (Lab 5) goes into detail on AD-Entra ID Integration.</small>
 <details>
-<summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots ➡️</b></summary>
+<summary>🖼️ <strong>CLICK HERE To View LAB 1 Diagrams And Screenshots ➡️</strong></summary>
 <br>
  
  #### Architecture Diagram
@@ -82,7 +82,7 @@
 * SSO is 1 login. many apps Login once in Okta. Open apps without new password.
   
 <details>
-<summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots ➡️</b></summary>
+<summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
 
 <br>
 
@@ -115,7 +115,7 @@
 * Certification, SoD, audit logs, revoke — prove who should still have access
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots ➡️</b></summary>
+<summary>🖼️ <strong>CLICK HERE To View LAB 3 Diagrams And Screenshots ➡️</strong></summary>
 
 <br>
 
@@ -145,7 +145,7 @@
 * AD change syncs forward. Entra ID updates, SailPoint picks it up on next pull.
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots ➡️</b></summary>
+<summary>🖼️ <strong>CLICK HERE To View LAB 4 Diagrams And Screenshots ➡️</strong></summary>
 
 <br>
 
@@ -220,7 +220,6 @@
 - SailPoint governs. AD is the hub. SailPoint = cert, requests, SoD, audit.
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 6 Diagrams And Screenshots ➡️</strong></summary>
-
 <br>
 
 #### Architecture Diagram
