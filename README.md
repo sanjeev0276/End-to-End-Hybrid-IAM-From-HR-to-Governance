@@ -239,26 +239,17 @@
 
 #### Architecture Diagram
 ![Architecture Diagram](Lab06-Audit-Enterprise-View/Screenshots/Architecture-Diagram.png)
-* **Joiner Onboarding Script:**  
-  ![Joiner_Onboarding_Script](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Joiner_Onboarding_Script.png)    
-* **IT Confirmation:**  
-  ![IT_Confirmation](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/IT_Confirmation.png)  
-* **Mover Script:**  
-  ![Mover_Script](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Mover_Script.png)    
-* **Finance Confirmation:**  
-  ![Finance_Confirmation](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Finance_Confirmation.png)
-* **Leaver Script:**  
-  ![Leaver_Script](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Leaver_Script.png)
-* **Deactivation Confirmation:**  
-  ![Deactivation_Confirmation](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Deactivation_Confirmation.png)
-* **CSV Driven Batch Processing:**  
-  ![CSV_Driven_Batch_Processing](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/CSV_Driven_Batch_Processing.png)
-* **Activated Deactivated Confirmation:** 
-  ![Activated_Deactivated_Confirmation](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Activated_Deactivated_Confirmation.png)
-* **HR Group Confirmation:** 
-  ![HR_Group_Confirmation](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/HR_Group_Confirmation.png)
-* **Finance Group Confirmation:** 
-  ![Finance_Group_Confirmation](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Finance_Group_Confirmation.png)
+* **Audit-Grant-Detail:**  
+  ![Audit-Grant-Detail](Lab06-Audit-Enterprise-View/Screenshots/Audit-Grant-Detail.png)    
+* **Audit-Log:**  
+  ![Audit-Log](Lab06-Audit-Enterprise-View/Screenshots/Audit-Log.png)  
+* **Audit-Revoke-Detail:**  
+  ![Audit-Revoke-Detail](Lab06-Audit-Enterprise-View/Audit-Revoke-Detail.png)    
+* **Failure-Test:**  
+  ![Failure-Test](Lab06-Audit-Enterprise-View/Screenshots/Failure-Test.png)
+* **Reconciliation:**  
+  ![Reconciliation](Lab06-Audit-Enterprise-View/Screenshots/Reconciliation.png)
+
 </details>
 
 ---
