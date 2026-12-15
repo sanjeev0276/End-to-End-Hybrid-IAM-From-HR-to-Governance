@@ -238,9 +238,8 @@
 <br>
 
 #### Architecture Diagram
-![Architecture Diagram](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Architecture_Diagram.png)
+![Architecture Diagram](Lab06-Audit-Enterprise-View/Screenshots/Architecture-Diagram.png)
 
-#### Joiner Mover Leaver Lifecycle
 * **Joiner Onboarding Script:**  
   ![Joiner_Onboarding_Script](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Joiner_Onboarding_Script.png)    
 * **IT Confirmation:**  
