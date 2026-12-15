@@ -227,11 +227,11 @@
 
 
 <a id="lab-6-okta-jml-lifecycle-automation"></a>
-### Lab 6: Okta JML Lifecycle Automation
+### Lab 6: Audit-Enterprise View
 **🔑 Key Learnings & Takeaways:**
-- Automates Joiner, Mover, and Leaver lifecycle actions using PowerShell and Active Directory.
-- Uses the Okta AD Agent and Full/Incremental Import to validate applicable AD changes in Okta.
-- Supports CSV-driven batch processing for multiple lifecycle actions.
+- Audit proves what happened. Who got access. Who approved it. When it was revoked.
+- Reconciliation proves it still matches. HR = AD = Entra = Okta = SailPoint. If not match → fix it.
+- SailPoint governs. AD is the hub. SailPoint = cert, requests, SoD, audit.
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 6 Diagrams And Screenshots ➡️</strong></summary>
 
