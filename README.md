@@ -24,11 +24,12 @@
 | **Lab 6** | 🏢 Audit-Enterprise View | ✅ | [**Go to Lab 6 >>**](#lab-6-okta-jml-lifecycle-automation) 
 ---
 ### 📈 Summary and Business Impact
-* **One trusted source for every identity (Lab 1):** HR feed becomes the single truth. No manual accounts, no duplicate identities.
-* **Movers get the right access automatically (Lab 1 and Lab 2):** When Ravi moved Finance → IT, he lost Finance access and gained IT access. No leftover access.
-* **Leavers lose access fast (Lab 1 and Lab 4):** Contractor was marked Terminated, then all remaining access was revoked and verified gone. No orphan accounts.
-* **Fraud risk is caught and fixed (Lab 3):** No one can both create and approve a payment. The violation was found (1), fixed, and re-checked (0).
-* **Every recorded access decision is traceable (Lab 4):** Managers reviewed, approved, and revoked access with a full history — who, what, when. Provides traceable evidence of recorded access reviews, approvals, and revocations. 
+* **HR is the single truth (Lab 1):** No manual accounts.
+* **One login with SSO + MFA (Lab 2):** No extra passwords.
+* **Fraud found (1), fixed, re-checked (0) (Lab 3):** One view for who has what.
+* **Movers get new access, lose old access (Lab 4):**  Leavers lose all access fast.
+* **Access follows the role, not the person (Lab 5):** Checked, certified, and revoked on time.
+* **Audit proves who got what, and when (Lab 6):** HR, AD, SailPoint match 3 / 3.
 ---
 ### 🛠️ Key Skills Demonstrated
 * Identity Foundation, SailPoint IIQ, Identity Governance, Identity Cube, Aggregation, Correlation 
@@ -256,25 +257,23 @@
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 ### 📊 Project Metrics
-Scope: Lab-scale demo with 4 fictional identities - built to demonstrate the full IGA lifecycle, not production scale.
+Scope: Lab-scale demo with 6 fictional identities - built to demonstrate the full IGA lifecycle, not production scale.
 | Metric | Count |
 | --- | --- |
-| Identities Managed | 4 |
-| Roles Created | 2 |
-| Entitlements Created | 5+ |
-| SoD Policies | 1 |
-| Violations Found | 1 |
-| Violations Remediated | 1 |
-| Certification Campaigns | 1 |
-| Access Requests Approved | 1 |
+| Identities Managed | 6 |
+| Systems Connected | 4 — HR, AD, Entra ID, Okta, SailPoint* |
+| JML Scenarios | 3 - Joiner, Mover, Leaver |
+| Reconciliation | 3 / 3 Match |
 
 ### 🏢 Real-World Enterprise Mapping
 | Lab | Enterprise Use Case |
 |------|------|
-| 👥 Lab 1 | HR Authoritative Source |
-| 🔑 Lab 2 | Birthright Access |
-| ⚖️ Lab 3 | Compliance Controls |
-| ✍️ Lab 4 | Quarterly Access Reviews |
+| 👥 Lab 1 | HR is source of truth for all hires |
+| 🔑 Lab 2 | One login for all company apps |
+| ⚖️ Lab 3 | See all access in one place, catch fraud |
+| ✍️ Lab 4 | Auto access when people join, move, leave |
+| 🏛️ Lab 5 | Access by role, reviewed and cleaned up |
+| 🏢 Lab 6 | Prove access with audit + match check |
 
 ---
 **🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
