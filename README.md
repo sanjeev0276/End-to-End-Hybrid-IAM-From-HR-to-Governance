@@ -49,7 +49,7 @@
 ### 🔍 Lab Details and Visual Proof
 <a id="lab-1-RBAC-Model"></a>
 #### Lab 1: HR-AD-EntraID Foundation
-**Key Learnings and Takeaways:**
+**🔑 Key Learnings and Takeaways:**
 * HR is the start. HR has the true list. HR says joined, moved, or left. Everyone follows HR.
 * AD is the middle. PowerShell made users in one go. No clicking one by one. AD holds users, groups, and passwords.
 * Entra Connect is the bridge. It copied AD users to Entra ID automatically.Changes in AD show up in Entra ID.
@@ -76,7 +76,7 @@
 
 <a id="lab-2-SAML-SSO-Integration"></a>
 ### Lab 2: Okta-SSO-MFA
-**Key Learnings and Takeaways:**
+**🔑 Key Learnings and Takeaways:**
 * AD is source. Okta is login. AD holds users. Okta checks login.
 * MFA stops password theft. Password alone is not enough. Need phone code too.
 * SSO is 1 login. many apps Login once in Okta. Open apps without new password.
@@ -109,8 +109,7 @@
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 <a id="lab-3-MFA-Policy"></a>
 ### Lab 3: SailPoint-IIQ-IGA-Fundamentals
-
-**Key Learnings and Takeaways:**
+**🔑 Key Learnings and Takeaways:**
 * HR is source. AD is hub.HR → AD → everything else pulls from AD
 * SailPoint doesn't create users. It pulls from AD and governs
 * Certification, SoD, audit logs, revoke — prove who should still have access
@@ -122,7 +121,6 @@
 
 #### Architecture Diagram
 ![Architecture Diagram](Lab03-SailPoint-IIQ-IGA-Fundamentals/Screenshots/Architecture-Diagram.png)
-
 * **Aggregation-HR-Source:**  
   ![Aggregation-HR-Source](Lab03-SailPoint-IIQ-IGA-Fundamentals/Screenshots/Aggregation-HR-Source.png)
 * **Identity-Cubes:**  
@@ -141,7 +139,7 @@
 
 <a id="lab-4-JML-Lifecycle"></a>
 ### Lab 4: JML-PowerShell
-**Key Learnings and Takeaways:**
+**🔑 Key Learnings and Takeaways:**
 * HR drives everything. One HR change starts the whole flow.
 * JML = 3 moves. Joiner creates, Mover updates, Leaver disables.
 * AD change syncs forward. Entra ID updates, SailPoint picks it up on next pull.
@@ -156,22 +154,16 @@
 
 * **HR-Employees-Before-Details:**  
   ![HR-Employees-Before-Details](Lab04-JML-PowerShell/Screenshots/HR-Employees-Before-Details.png)  
-
 * **HR-Employees-After-Details:**  
  ![HR-Employees-After-Details](Lab04-JML-PowerShell/Screenshots/HR-Employees-After-Details.png)
-
 * **Active-Directory-Before-Details:**  
   ![AD-Before-Details](Lab04-JML-PowerShell/Screenshots/AD-Before-Details.png)  
-
 * **Active-Directory-After-Details:**  
  ![AD-After-Details](Lab04-JML-PowerShell/Screenshots/AD-After-Details.png) 
-
 * **EntraID-Maya-Disabled-Profile:**  
-  ![EntraID-Maya-Disabled-Profile](Lab04-JML-PowerShell/Screenshots/EntraID-Maya-Disabled-Profile.png)
-  
+  ![EntraID-Maya-Disabled-Profile](Lab04-JML-PowerShell/Screenshots/EntraID-Maya-Disabled-Profile.png)  
 * **EntraID-Ravi-Finance-Profile:**  
   ![EntraID-Ravi-Finance-Profile](Lab04-JML-PowerShell/Screenshots/EntraID-Ravi-Finance-Profile.png)
-
 * **EntraID-Users-After:**  
   ![EntraID-Users-After](Lab04-JML-PowerShell/Screenshots/EntraID-Users-After.png)
 
@@ -194,28 +186,21 @@
 
 #### Architecture Diagram
 ![Architecture Diagram](Lab05-Governance-RBAC/Screenshots/Architecture-Diagram.png)
-
 * **SailPoint-Identities-After-Aggregation:**  
-  ![SailPoint-Identities-After](Lab05-Governance-RBAC/Screenshots/SailPoint-Identities-After.png)  
-
+  ![SailPoint-Identities-After](Lab05-Governance-RBAC/Screenshots/SailPoint-Identities-After.png) 
 * **Role-List:**  
  ![Role-List](Lab05-Governance-RBAC/Screenshots/Role-List.png)
-
 * **Request-Temp-Finance-Submitted:**  
   ![Request-Temp-Finance-Submitted](Lab05-Governance-RBAC/Screenshots/Request-Temp-Finance-Submitted.png)  
 
 * **Request-Asha-ITBase-Submitted:**  
- ![Request-Asha-ITBase-Submitted](Lab05-Governance-RBAC/Screenshots/Request-Asha-ITBase-Submitted.png) 
-  
+ ![Request-Asha-ITBase-Submitted](Lab05-Governance-RBAC/Screenshots/Request-Asha-ITBase-Submitted.png)   
 * **Role-Entitlements:**  
   ![Role-Entitlements](Lab05-Governance-RBAC/Screenshots/Role-Entitlements.png)
-
 * **Requests-Approved-Rejected:**  
-  ![Requests-Approved-Rejected](Lab05-Governance-RBAC/Screenshots/Requests-Approved-Rejected.png)
-  
+  ![Requests-Approved-Rejected](Lab05-Governance-RBAC/Screenshots/Requests-Approved-Rejected.png)  
 * **Certification:**  
-  ![Certification](Lab05-Governance-RBAC/Screenshots/Certification.png)
-  
+  ![Certification](Lab05-Governance-RBAC/Screenshots/Certification.png)  
 * **Revoke-AD-After:**  
   ![Revoke-AD-After](Lab05-Governance-RBAC/Screenshots/Revoke-AD-After.png)
 
