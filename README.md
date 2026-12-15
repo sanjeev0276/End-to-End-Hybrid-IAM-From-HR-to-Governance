@@ -40,11 +40,9 @@
 ### 🧰 Technologies Used
 | Category | Technologies |
 |-----------|-------------|
-| HR Source | SQL Server |
-| Directory | Active Directory |
-| Cloud Identity | Entra ID |
-| SSO / MFA | Okta |
-| Governance | SailPoint IIQ |
+| Source | HR + SQL Server |
+| Directory | AD + Entra ID |
+| Access + Governance | Okta + SailPoint IIQ |
 | Automation | PowerShell |
 
 ### 🔍 Lab Details and Visual Proof
