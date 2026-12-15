@@ -40,11 +40,12 @@
 ### 🧰 Technologies Used
 | Category | Technologies |
 |-----------|-------------|
-| IGA Platform | SailPoint IdentityIQ (IIQ) |
-| Identity Source | HR-Source, Delimited File Connector, HR_Feed.csv |
-| Access Model | RBAC, Roles, Entitlements |
-| Governance | SoD Policy, Access Certification |
-| Lifecycle | Joiner-Mover-Leaver (JML) |
+| HR Source | SQL Server |
+| Directory | Active Directory |
+| Cloud Identity | Entra ID |
+| SSO / MFA | Okta |
+| Governance | SailPoint IIQ |
+| Automation | PowerShell |
 
 ### 🔍 Lab Details and Visual Proof
 <a id="lab-1-RBAC-Model"></a>
