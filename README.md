@@ -1,11 +1,11 @@
-## 📦 End-to-End Hybrid IAM - From HR to Governance Project (Original)    
+## 📦 End-to-End Hybrid IAM - From HR to Governance Project     
 [![Hybrid IAM](https://img.shields.io/badge/Hybrid_IAM-End--to--End-0A2A5A?style=flat-square)](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance)
 [![HR to AD](https://img.shields.io/badge/HR_SQL-AD-1A5D1A?style=flat-square)](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance)
 [![Entra ID](https://img.shields.io/badge/Entra_ID-Hybrid_Identity-0078D4?style=flat-square)](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance)
 [![Okta](https://img.shields.io/badge/Okta-SSO_MFA-00297A?style=flat-square)](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance)
 [![SailPoint](https://img.shields.io/badge/SailPoint-Governance-800000?style=flat-square)](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance)
 
-**• Author:** Sanjeev Shrestha | DFW, TX (Shrestha Technologies)  
+**• Author:** Sanjeev Shrestha | DFW, TX (Shrestha Technologies) | Original  
 **• Target Roles:** IAM/IGA Engineer | Identity Engineer | Entra ID • Okta • SailPoint Engineer <br>
 **• Environment:** Entra ID, Okta, SailPoint IIQ, AD, VMware, Azure, SQL Server <br>
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
