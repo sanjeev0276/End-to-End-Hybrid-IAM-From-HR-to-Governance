@@ -32,10 +32,10 @@
 * **Audit proves who got what, and when (Lab 6):** HR, AD, SailPoint match 3 / 3.
 ---
 ### 🛠️ Key Skills Demonstrated
-* Identity Foundation, SailPoint IIQ, Identity Governance, Identity Cube, Aggregation, Correlation 
-* RBAC & Entitlements, HR-Source, Delimited File Connector, HR_Feed.csv, Roles
-* SoD & Policy Violations, Remediation
-* Access Certification & Requests, Joiner-Mover-Leaver (JML)
+* Hybrid Identity Foundation. HR is source. AD is hub. HR → AD → Entra ID.
+* SSO / MFA & App Access. Okta SSO + MFA. Apps + login flow.
+* SailPoint IIQ.Roles. SoD. Certification. RBAC. Requests + approvals.
+* JML Automation + Audit PowerShell.Audit logs. Failure testing.Reconciliation
   
 ### 🧰 Technologies Used
 | Category | Technologies |
