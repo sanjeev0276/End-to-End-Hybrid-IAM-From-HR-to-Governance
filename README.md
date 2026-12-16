@@ -44,7 +44,7 @@
 | Directory | AD + Entra ID |
 | Access + Governance | Okta + SailPoint IIQ |
 | Automation | PowerShell |
-| AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok |
+| AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok, Gemini |
 
 ### 🔍 Lab Details and Visual Proof
 <a id="lab-1-RBAC-Model"></a>
