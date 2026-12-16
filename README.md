@@ -43,7 +43,8 @@
 | Source | HR + SQL Server |
 | Directory | AD + Entra ID |
 | Access + Governance | Okta + SailPoint IIQ |
-| Automation & AI | PowerShell, Claude, ChatGPT |
+| Automation | PowerShell |
+| AI-Assisted Engineering | Claude, ChatGPT, Copilot |
 
 ### 🔍 Lab Details and Visual Proof
 <a id="lab-1-RBAC-Model"></a>
