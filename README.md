@@ -10,7 +10,7 @@
 **• Environment:** Entra ID, Okta, SailPoint IIQ, AD, VMware, Azure, SQL Server <br>
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
 ### 🗺️ Overall Architecture Overview 
- ![Architecture_Overview](Overall-Architecture-Diagram-V2.png)
+ ![Architecture_Overview](Overall-Architecture-Diagram-Featured.png)
  
 ### 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
