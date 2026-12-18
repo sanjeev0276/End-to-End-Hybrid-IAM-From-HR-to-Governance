@@ -5,8 +5,8 @@
 [![Okta](https://img.shields.io/badge/Okta-SSO_MFA-00297A?style=flat-square)](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance)
 [![SailPoint](https://img.shields.io/badge/SailPoint-Governance-800000?style=flat-square)](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance)
 
-**• Author:** Sanjeev Shrestha | DFW, TX (Shrestha Technologies) | Original  
-**• Target Roles:** IAM/IGA Engineer | Identity Engineer | Entra ID • Okta • SailPoint Engineer <br>
+**• Author:** Sanjeev Shrestha | DFW, TX  
+**• Target Roles:** IAM/IGA Engineer | SailPoint Engineer | Okta Engineer | Entra ID Engineer  <br>
 **• Environment:** Entra ID, Okta, SailPoint IIQ, AD, VMware, Azure, SQL Server <br>
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
 ### 🗺️ Overall Architecture Overview 
