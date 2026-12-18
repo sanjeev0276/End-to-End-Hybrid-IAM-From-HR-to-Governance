@@ -263,5 +263,5 @@ Scope: Lab-scale demo with 6 fictional identities - built to demonstrate the ful
 **SailPoint API-Driven IGA Automation** *Original Coming Soon*<br>
 
 ---
-**🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
+**🌐 Connect with me on LinkedIn:** www.linkedin.com/in/sanjeev-shrestha-iam
 
