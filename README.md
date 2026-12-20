@@ -15,14 +15,14 @@
 ---
 ### 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
-|    Lab    | Focus Area                 | Status | Jump to Lab  |
-|-----------|-------------------------------------------|-----------|---------------------------------------------------------------------------|
-| **Lab01** | 👥 HR-AD-EntraID Foundation |✅ |[**Go to Lab 1 ➡️**](#lab-1-RBAC-Model)  |
-| **Lab02** | 🔑 Okta-SSO-MFA | ✅ |[**Go to Lab 2 ➡️**](#lab-2-SAML-SSO-Integration) |
-| **Lab03** | ⚖️ SailPoint-IIQ-IGA-Fundamentals | ✅ |[**Go to Lab 3 ➡️**](#lab-3-MFA-Policy)  |
-| **Lab04** | ✍️ JML-PowerShell | ✅ |[**Go to Lab 4 ➡️**](#lab-4-JML-Lifecycle) |
-| **Lab05** | 🏛️ Governance-RBAC | ✅ | [**Go to Lab 5 ➡️**](#lab-5-adaptive-mfa-step-up-authentication--zero-trust) |
-| **Lab06** | 🏢 Audit-Enterprise View | ✅ | [**Go to Lab 6 ➡️**](#lab-6-okta-jml-lifecycle-automation) 
+| Focus Area                 | Status | Jump to Lab  |
+|-------------------------------------------|-----------|---------------------------------------------------------------------------|
+| 👥 HR-AD-EntraID Foundation |✅ |[**Go to Lab01 ➡️**](#lab-1-RBAC-Model)  |
+| 🔑 Okta-SSO-MFA | ✅ |[**Go to Lab02 ➡️**](#lab-2-SAML-SSO-Integration) |
+| ⚖️ SailPoint-IIQ-IGA-Fundamentals | ✅ |[**Go to Lab03 ➡️**](#lab-3-MFA-Policy)  |
+| ✍️ JML-PowerShell | ✅ |[**Go to Lab04 ➡️**](#lab-4-JML-Lifecycle) |
+| 🏛️ Governance-RBAC | ✅ | [**Go to Lab05 ➡️**](#lab-5-adaptive-mfa-step-up-authentication--zero-trust) |
+| 🏢 Audit-Enterprise View | ✅ | [**Go to Lab06 ➡️**](#lab-6-okta-jml-lifecycle-automation) 
 ---
 ### 📈 Summary and Business Impact
 * **HR is the single truth (Lab 1):** No manual accounts.
