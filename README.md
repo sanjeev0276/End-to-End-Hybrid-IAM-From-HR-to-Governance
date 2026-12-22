@@ -48,9 +48,8 @@
 | Automation | PowerShell |
 | AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok, Gemini |
 
-### 🔍 Lab Details and Visual Proof
 <a id="lab-1-RBAC-Model"></a>
-### Lab 1: HR-AD-EntraID Foundation
+###🔍 Lab 1: HR-AD-EntraID Foundation
 **🔑 Key Learnings and Takeaways:**
 * HR is the start. HR has the true list. HR says joined, moved, or left. Everyone follows HR.
 * AD is the middle. PowerShell made users in one go. No clicking one by one. AD holds users, groups, and passwords.
