@@ -15,7 +15,7 @@
 ---
 ### 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
-|Lab|Focus Area|Done|
+|Lab|Key Area|Done|
 |-|-|-|
 |[**View Lab01  ➡️**](#lab-1-RBAC-Model)|HR-AD-EntraID Foundation|✅|
 |[**View Lab02  ➡️**](#lab-2-SAML-SSO-Integration)|Okta-SSO-MFA|✅|
