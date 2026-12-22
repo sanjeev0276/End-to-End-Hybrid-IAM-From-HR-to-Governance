@@ -210,14 +210,11 @@
 
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
-
-
-
 <a id="lab-6-okta-jml-lifecycle-automation"></a>
 ### 🔍 Lab 6: Audit-Enterprise View
 **🔑 Key Learnings & Takeaways:**
-- Audit proves what happened. Who got access. Who approved it. When it was revoked.
-- Reconciliation proves it matches. HR = AD = Entra = Okta = SailPoint. If not match → fix it.
+- Audit proves who got access, who approved it, and when it was revoked.
+- Reconciliation proves it matches. HR = AD = Entra = Okta = SailPoint. If not, fix it.
 - SailPoint governs. AD is the hub. SailPoint = cert, requests, SoD, audit.
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 6 Diagrams And Screenshots ➡️</strong></summary>
