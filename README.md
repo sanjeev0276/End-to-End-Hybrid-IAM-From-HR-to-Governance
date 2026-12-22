@@ -6,7 +6,7 @@
 [![SailPoint](https://img.shields.io/badge/SailPoint-Governance-800000?style=flat-square)](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance)
 
 **• Author:** Sanjeev Shrestha | DFW, TX  
-**• Target Roles:** IAM/IGA Engineer | Entra ID • Okta • SailPoint • Active Directory | Engineer <br>
+**• Target Roles:** IAM/IGA Engineer | Entra ID | Okta | SailPoint | Active Directory | Engineer <br>
 **• Environment:** Entra ID, Okta, SailPoint IIQ, AD, VMware, Azure, SQL Server <br>
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
 ### 🗺️ Overall Architecture Overview 
