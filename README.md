@@ -17,12 +17,12 @@
 <a id="lab-execution-status"></a>
 |Lab|Focus Area|Done|
 |---|----|---|
-|[**View Lab01 ➡️**](#lab-1-RBAC-Model)|👥 HR-AD-EntraID Foundation|✅|
-|[**View Lab02 ➡️**](#lab-2-SAML-SSO-Integration)|🔑 Okta-SSO-MFA|✅|
-|[**View Lab03 ➡️**](#lab-3-MFA-Policy)|⚖️ SailPoint-IIQ Fundamentals|✅|
-|[**View Lab04 ➡️**](#lab-4-JML-Lifecycle)|✍️ JML-PowerShell|✅|
-|[**View Lab05 ➡️**](#lab-5-adaptive-mfa-step-up-authentication--zero-trust)|🏛️ Governance-RBAC|✅|
-|[**View Lab06 ➡️**](#lab-6-okta-jml-lifecycle-automation)|🏢 Audit-Enterprise View|✅
+|[**View Lab01 ➡️**](#lab-1-RBAC-Model)|HR-AD-EntraID Foundation|✅|
+|[**View Lab02 ➡️**](#lab-2-SAML-SSO-Integration)|Okta-SSO-MFA|✅|
+|[**View Lab03 ➡️**](#lab-3-MFA-Policy)|SailPoint-IIQ Fundamentals|✅|
+|[**View Lab04 ➡️**](#lab-4-JML-Lifecycle)|JML-PowerShell|✅|
+|[**View Lab05 ➡️**](#lab-5-adaptive-mfa-step-up-authentication--zero-trust)|Governance-RBAC|✅|
+|[**View Lab06 ➡️**](#lab-6-okta-jml-lifecycle-automation)|Audit-Enterprise View|✅
 
 ---
 ### 📈 Summary and Business Impact
