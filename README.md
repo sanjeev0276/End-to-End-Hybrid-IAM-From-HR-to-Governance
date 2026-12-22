@@ -217,7 +217,7 @@
 ### 🔍 Lab 6: Audit-Enterprise View
 **🔑 Key Learnings & Takeaways:**
 - Audit proves what happened. Who got access. Who approved it. When it was revoked.
-- Reconciliation proves it still matches. HR = AD = Entra = Okta = SailPoint. If not match → fix it.
+- Reconciliation proves it matches. HR = AD = Entra = Okta = SailPoint. If not match → fix it.
 - SailPoint governs. AD is the hub. SailPoint = cert, requests, SoD, audit.
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 6 Diagrams And Screenshots ➡️</strong></summary>
