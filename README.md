@@ -250,12 +250,12 @@ Scope: Lab-scale demo with 6 fictional identities - built to demonstrate the ful
 ### 🏢 Real-World Enterprise Mapping
 |Lab|Enterprise Use Case|
 |-|-|
-|👥 Lab 1| HR is source of truth for all hires |
-|🔑 Lab 2| One login for all company apps |
-|⚖️ Lab 3| See all access in one place, catch fraud |
-|✍️ Lab 4| Auto access when people join, move, leave |
-|🏛️ Lab 5| Access by role, reviewed and cleaned up |
-|🏢 Lab 6| Prove access with audit + match check |
+|👥 Lab01| HR is source of truth for all hires |
+|🔑 Lab02| One login for all company apps |
+|⚖️ Lab03| See all access in one place, catch fraud |
+|✍️ Lab04| Auto access when people join, move, leave |
+|🏛️ Lab05| Access by role, reviewed and cleaned up |
+|🏢 Lab06| Prove access with audit + match check |
 
 ### 🔜 What's Next
 **SailPoint API-Driven IGA Automation** *Original Coming Soon*<br>
