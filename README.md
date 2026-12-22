@@ -76,7 +76,7 @@
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-2-SAML-SSO-Integration"></a>
-### Lab 2: Okta-SSO-MFA
+### 🔍 Lab 2: Okta-SSO-MFA
 **🔑 Key Learnings and Takeaways:**
 * AD is source. Okta is login. AD holds users. Okta checks login.
 * MFA stops password theft. Password alone is not enough. Need phone code too.
@@ -109,7 +109,7 @@
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 <a id="lab-3-MFA-Policy"></a>
-### Lab 3: SailPoint-IIQ-IGA-Fundamentals
+### 🔍 Lab 3: SailPoint-IIQ-IGA-Fundamentals
 **🔑 Key Learnings and Takeaways:**
 * HR is source. AD is hub.HR → AD → everything else pulls from AD
 * SailPoint doesn't create users. It pulls from AD and governs
@@ -139,7 +139,7 @@
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-4-JML-Lifecycle"></a>
-### Lab 4: JML-PowerShell
+### 🔍 Lab 4: JML-PowerShell
 **🔑 Key Learnings and Takeaways:**
 * HR drives everything. One HR change starts the whole flow.
 * JML = 3 moves. Joiner creates, Mover updates, Leaver disables.
@@ -174,7 +174,7 @@
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-5-adaptive-mfa-step-up-authentication--zero-trust"></a>
-### Lab 5: Adaptive MFA, Step-Up Authentication and Zero Trust
+### 🔍 Lab 5: Adaptive MFA, Step-Up Authentication and Zero Trust
 **🔑 Key Learnings and Takeaways:**
 * Access follows role, not person.
 * No access without request and approval.
@@ -214,7 +214,7 @@
 
 
 <a id="lab-6-okta-jml-lifecycle-automation"></a>
-### Lab 6: Audit-Enterprise View
+### 🔍 Lab 6: Audit-Enterprise View
 **🔑 Key Learnings & Takeaways:**
 - Audit proves what happened. Who got access. Who approved it. When it was revoked.
 - Reconciliation proves it still matches. HR = AD = Entra = Okta = SailPoint. If not match → fix it.
